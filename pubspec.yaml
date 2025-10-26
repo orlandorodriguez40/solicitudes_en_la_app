@@ -1,0 +1,36 @@
+name: solicitudes_en_la_app
+description: "App Flutter para gestionar solicitudes con backend remoto"
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔗 Comunicación y utilidades
+  http: ^0.13.5
+  logger: ^2.0.2
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+
+  # 🧩 Opcionales para escalar
+  # provider: ^6.1.1           # Manejo de estado reactivo
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/document_icon.png
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/document_icon.png"
